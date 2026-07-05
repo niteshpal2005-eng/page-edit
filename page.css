@@ -1,0 +1,150 @@
+nav {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+header{
+    font-size: 30px;
+}
+
+.right ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    font-size: 18px;
+}
+
+.right ul li {
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+
+
+}
+
+.logo img {
+    width: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    list-style: none;
+}
+
+.right ul li img {
+    height: 25px;
+
+}
+
+.right ul li div {
+    position: relative;
+    top: 6px;
+    padding: 0px 3px;
+}
+
+.first {
+
+
+    align-items: center;
+
+    position: relative;
+    top: 70px;
+}
+
+.m {
+    font-weight: 1000;
+    font-size: 50px;
+
+}
+
+.m2 {
+    color: grey;
+    font-size: 15px;
+    width: 35vw;
+    font-family: sans-serif;
+    text-align: center;
+}
+
+.first img {
+    height: 40px;
+
+}
+
+.first button {
+
+    background-color: #ffd741;
+    color: #2e2e2e;
+    padding: 12px 22px;
+    font-size: 14px;
+    font-weight: 500;
+    border-radius: 6px;
+    transition: all .4s ease-in-out;
+}
+
+
+.sec {
+    margin: auto;
+    width: 70vw;
+    position: relative;
+    top: 140px;
+    
+}
+
+.sec img{border-radius: 200px;
+
+}
+.small {
+    font-size: 12px;
+}
+.download{
+    position: relative;
+    left: -308px;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    gap: 5px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.item{
+    background-color: #F2F0EC;
+    padding: 23px;
+    border-radius: 12px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 20px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+.item-lang{
+    text-align: center;
+    padding-bottom: 51px;
+    font-weight: 650;
+}
+
+.btn{
+    background-color: #02f8fc;
+    color: #2e2e2e;
+    padding: 10px 10px;
+    font-size: 12px;
+    font-weight: 500;
+    border-radius: 6px;
+}
+.green{
+    background-color: rgb(0, 253, 0);
+}
+
+.grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr ;
+    gap: 20px;
+}
+
+@media screen and (max-width : 500px){
+    .grid{
+        grid-template-columns: 1fr;
+    }
+    
+}
